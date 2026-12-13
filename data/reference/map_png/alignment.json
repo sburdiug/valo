@@ -1,0 +1,113 @@
+{
+  "method": "uniform scale and translation fitted to shared broadcast edge templates; correlation is not confidence",
+  "maps": {
+    "abyss": {
+      "scale": 0.37109375,
+      "resized_width": 380,
+      "resized_height": 380,
+      "offset_x": 4,
+      "offset_y": -1,
+      "edge_correlation": 0.6020514369010925,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "abyss.png",
+      "aligned_file": "aligned/abyss.png"
+    },
+    "ascent": {
+      "scale": 0.37109375,
+      "resized_width": 380,
+      "resized_height": 380,
+      "offset_x": 4,
+      "offset_y": -1,
+      "edge_correlation": 0.39943188428878784,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "ascent.png",
+      "aligned_file": "aligned/ascent.png"
+    },
+    "haven": {
+      "scale": 0.3720703125,
+      "resized_width": 381,
+      "resized_height": 381,
+      "offset_x": 2,
+      "offset_y": -2,
+      "edge_correlation": 0.4368489682674408,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "haven.png",
+      "aligned_file": "aligned/haven.png"
+    },
+    "lotus": {
+      "scale": 0.3720703125,
+      "resized_width": 381,
+      "resized_height": 381,
+      "offset_x": 2,
+      "offset_y": -2,
+      "edge_correlation": 0.4376313090324402,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "lotus.png",
+      "aligned_file": "aligned/lotus.png"
+    },
+    "split": {
+      "scale": 0.37109375,
+      "resized_width": 380,
+      "resized_height": 380,
+      "offset_x": 4,
+      "offset_y": -1,
+      "edge_correlation": 0.5246378183364868,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "split.png",
+      "aligned_file": "aligned/split.png"
+    },
+    "summit": {
+      "scale": 0.37109375,
+      "resized_width": 380,
+      "resized_height": 380,
+      "offset_x": 4,
+      "offset_y": -1,
+      "edge_correlation": 0.5196646451950073,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "summit.png",
+      "aligned_file": "aligned/summit.png"
+    },
+    "sunset": {
+      "scale": 0.37109375,
+      "resized_width": 380,
+      "resized_height": 380,
+      "offset_x": 4,
+      "offset_y": -1,
+      "edge_correlation": 0.5210503935813904,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "sunset.png",
+      "aligned_file": "aligned/sunset.png"
+    },
+    "bind": {
+      "scale": 0.3720703125,
+      "resized_width": 381,
+      "resized_height": 381,
+      "offset_x": 3,
+      "offset_y": -2,
+      "edge_correlation": 0.5490110516548157,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "bind.png",
+      "aligned_file": "aligned/bind.png"
+    },
+    "corrode": {
+      "scale": 0.3720703125,
+      "resized_width": 381,
+      "resized_height": 381,
+      "offset_x": 3,
+      "offset_y": -2,
+      "edge_correlation": 0.5254421234130859,
+      "crop_width": 389,
+      "crop_height": 390,
+      "source_file": "corrode.png",
+      "aligned_file": "aligned/corrode.png"
+    }
+  }
+}

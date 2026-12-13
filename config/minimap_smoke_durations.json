@@ -1,0 +1,39 @@
+{
+  "11.05": [
+    {"agent": "astra", "ability": "Nebula", "duration_s": 14.25, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "astra", "ability": "Dissipate", "duration_s": 1.0, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "brimstone", "ability": "Sky Smoke", "duration_s": 19.25, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-2-0/"},
+    {"agent": "clove", "ability": "Ruse", "duration_s": 14.0, "source": "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-12-05/"},
+    {"agent": "cypher", "ability": "Cyber Cage", "duration_s": 7.25, "source": "https://wiki.playvalorant.com/en-us/Cyber_Cage"},
+    {"agent": "harbor", "ability": "Cove", "duration_s": null, "source": "https://wiki.playvalorant.com/en-us/Cove"},
+    {"agent": "jett", "ability": "Cloudburst", "duration_s": 2.5, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-7-04/"},
+    {"agent": "omen", "ability": "Dark Cover", "duration_s": 15.0, "source": "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-0-50/"},
+    {"agent": "viper", "ability": "Poison Cloud", "duration_s": null, "source": "https://wiki.playvalorant.com/en-us/Poison_Cloud"}
+  ],
+  "13.05": [
+    {"agent": "astra", "ability": "Nebula", "duration_s": 14.25, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "astra", "ability": "Dissipate", "duration_s": 1.0, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "brimstone", "ability": "Sky Smoke", "duration_s": 19.25, "source": "https://wiki.playvalorant.com/en-us/Sky_Smoke"},
+    {"agent": "clove", "ability": "Ruse", "cast_state": "alive", "duration_s": 14.0, "source": "https://wiki.playvalorant.com/en-us/Ruse"},
+    {"agent": "clove", "ability": "Ruse", "cast_state": "dead", "duration_s": 6.0, "source": "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-12-05/"},
+    {"agent": "cypher", "ability": "Cyber Cage", "duration_s": 7.25, "source": "https://wiki.playvalorant.com/en-us/Cyber_Cage"},
+    {"agent": "harbor", "ability": "Cove", "duration_s": 19.25, "can_end_early": true, "source": "https://wiki.playvalorant.com/en-us/Cove"},
+    {"agent": "jett", "ability": "Cloudburst", "duration_s": 2.5, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-7-04/"},
+    {"agent": "miks", "ability": "Waveform", "duration_s": 16.75, "source": "https://wiki.playvalorant.com/en-us/Waveform"},
+    {"agent": "omen", "ability": "Dark Cover", "duration_s": 15.0, "source": "https://wiki.playvalorant.com/en-us/Dark_Cover"},
+    {"agent": "viper", "ability": "Poison Cloud", "duration_s": null, "source": "https://wiki.playvalorant.com/en-us/Poison_Cloud"}
+  ],
+  "13.08": [
+    {"agent": "astra", "ability": "Nebula", "duration_s": 14.25, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "astra", "ability": "Dissipate", "duration_s": 1.0, "source": "https://wiki.playvalorant.com/en-us/Nebula_/_Dissipate"},
+    {"agent": "brimstone", "ability": "Sky Smoke", "duration_s": 19.25, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-2-0/"},
+    {"agent": "clove", "ability": "Ruse", "cast_state": "alive", "duration_s": 14.0, "source": "https://wiki.playvalorant.com/en-us/Ruse"},
+    {"agent": "clove", "ability": "Ruse", "cast_state": "dead", "duration_s": 6.0, "source": "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-12-05/"},
+    {"agent": "cypher", "ability": "Cyber Cage", "duration_s": 7.25, "source": "https://wiki.playvalorant.com/en-us/Cyber_Cage"},
+    {"agent": "harbor", "ability": "Cove", "duration_s": 19.25, "can_end_early": true, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-02/"},
+    {"agent": "jett", "ability": "Cloudburst", "duration_s": 2.5, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-7-04/"},
+    {"agent": "miks", "ability": "Waveform", "duration_s": 16.75, "source": "https://wiki.playvalorant.com/en-us/Waveform"},
+    {"agent": "omen", "ability": "Dark Cover", "duration_s": 15.0, "source": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-0-50/"},
+    {"agent": "viper", "ability": "Poison Cloud", "duration_s": null, "source": "https://wiki.playvalorant.com/en-us/Poison_Cloud"}
+  ]
+}

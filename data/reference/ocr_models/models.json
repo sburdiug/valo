@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx",
+    "revision": "3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b",
+    "file": "inference.onnx",
+    "path": "data\\cache\\hud_name_models\\en_PP-OCRv5_mobile_rec_onnx\\inference.onnx",
+    "url": "https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx/resolve/3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b/inference.onnx",
+    "sha256": "b5f833dfc5d0eb71da397b4efa06ebeee9b431b690a47d6af40d77d8eabc557f",
+    "bytes": 7848423
+  },
+  {
+    "repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx",
+    "revision": "3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b",
+    "file": "inference.yml",
+    "path": "data\\cache\\hud_name_models\\en_PP-OCRv5_mobile_rec_onnx\\inference.yml",
+    "url": "https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx/resolve/3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b/inference.yml",
+    "sha256": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067",
+    "bytes": 3964
+  }
+]

@@ -1,0 +1,879 @@
+{
+  "assets": [
+    {
+      "agent": "astra",
+      "candidate": "killfeed_focus_h36_32x20",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\astra.png",
+      "source_sha256": "9663142782b3354f77c018477309748467e16c9acc88fcff2218ff37a2214441",
+      "calibration_cards": 2,
+      "shape": [
+        20,
+        32,
+        4
+      ],
+      "file": "astra.png",
+      "sha256": "0657c2beba98662ffb39b7e7c9b30a18e1b3c0259c74441f1fbff7c281dc1515",
+      "source_url": "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/killfeedportrait.png",
+      "resize_wh": [
+        72,
+        36
+      ],
+      "crop_xywh": [
+        20,
+        8,
+        32,
+        20
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "breach",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\breach.png",
+      "source_sha256": "a5790a8359e19c73fec116e3a444d20c438b92f64f429980d4e4fbc1e3de0532",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "breach.png",
+      "sha256": "6a15bc83ee402b131e3dfe673b250f453e693e5567fded3a3482098de7ae8e2f",
+      "source_url": "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "brimstone",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\brimstone.png",
+      "source_sha256": "dda595feaae13981ff61b8ee855b56b03161778e4f229f3305fa397966d82145",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "brimstone.png",
+      "sha256": "5bf95c90b7cda1b169d8eecd0c7711f57917568b524eef60d1646c56148c4ebc",
+      "source_url": "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "chamber",
+      "candidate": "killfeed_focus_h34_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\chamber.png",
+      "source_sha256": "bcb197905f28742992c791aa50a9dbf6269779e99a128b64c3a65068cafc102d",
+      "calibration_cards": 29,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "chamber.png",
+      "sha256": "6f970f736c3bfba3807344fddab55d5d94ec37b030506194c0c339ca72baa979",
+      "source_url": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/killfeedportrait.png",
+      "resize_wh": [
+        68,
+        34
+      ],
+      "crop_xywh": [
+        22,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "clove",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\clove.png",
+      "source_sha256": "ea576baa86e3ebd70d064e042f1468d2015c72def6816c8b072e6643eae841db",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "clove.png",
+      "sha256": "1d908f5a4374770d54957e27a00a18359bbff75cec6db8bb5986ef5454c88d0f",
+      "source_url": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "cypher",
+      "candidate": "killfeed_h28_face",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\cypher.png",
+      "source_sha256": "742ddb3d0f6244a2e831f7ddb91f24d4b944e76bd68be7ddd779de1b863e9905",
+      "calibration_cards": 12,
+      "shape": [
+        22,
+        33,
+        4
+      ],
+      "file": "cypher.png",
+      "sha256": "7735f7d1a0acec0e81f3c611fcc2bd80a77207969e323baeba5712496c3e515a",
+      "source_url": "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/killfeedportrait.png",
+      "resize_wh": [
+        56,
+        28
+      ],
+      "crop_xywh": [
+        11,
+        3,
+        33,
+        22
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "deadlock",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\deadlock.png",
+      "source_sha256": "7f196a727f95ce4e02c73f438b97930308fb66502827bad231d888218d4a5cf1",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "deadlock.png",
+      "sha256": "5a9dd433b098e54a6b6169bfd5c930c9ce9dd756565c7f77ebad1c8424ee8058",
+      "source_url": "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "fade",
+      "candidate": "killfeed_focus_h37_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\fade.png",
+      "source_sha256": "073be0448dc46d791a54c04bc0e5ae57753200c6458cc9ba8be7f3048cb26ebc",
+      "calibration_cards": 37,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "fade.png",
+      "sha256": "80c59e38a2d5325fbf68cb76a932fdbfbc9cb73b7a1870299c20b2ea985004d9",
+      "source_url": "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/killfeedportrait.png",
+      "resize_wh": [
+        74,
+        37
+      ],
+      "crop_xywh": [
+        25,
+        10,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "gekko",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\gekko.png",
+      "source_sha256": "6f73f4ac4e76241facbeb0714b9354b9b4f75441929af73a672e3a975e4a9e51",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "gekko.png",
+      "sha256": "540e60f1f017234fe89ba1c2cd257e8ffb6b0ce6a8217d288bd3e2cacc750c27",
+      "source_url": "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "harbor",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\harbor.png",
+      "source_sha256": "17b5daf4b1350db2c0e39c74d4dfd1ce864b384b6d220a2e1cbca82a0c22eb93",
+      "calibration_cards": 5,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "harbor.png",
+      "sha256": "18cf7d84cfabd6651139807c58c5315b4f06f601de7ff62b99ebb323bfc5b591",
+      "source_url": "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "iso",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\iso.png",
+      "source_sha256": "0616443e71e092b53f9d0316d689f9217a2207b9d54fdc3fda647032a8b42a62",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "iso.png",
+      "sha256": "6fd6dd9fa4e81141f1b0e98bd79c9bf49b47beeeadbcf0e7fe4def17524c087f",
+      "source_url": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "jett",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\jett.png",
+      "source_sha256": "516d6de3bed4405e2658cb44531d69612dedcdf36ff1262110a2bde4aee8a715",
+      "calibration_cards": 4,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "jett.png",
+      "sha256": "c5a1ebfd8ead555f27f069a411035adde56bf332b6c8101cd1cdf0efbea9f2dc",
+      "source_url": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "kay_o",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\kay_o.png",
+      "source_sha256": "d34aa6a634caa3f3b8cf1fd03444483dce306443e59ebf5b139f4ebe5ae0ad55",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "kay_o.png",
+      "sha256": "ba0e28ec060b89709424490dbdc69eb81adaa0a3be354ff96cd05344bb66c4e8",
+      "source_url": "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "killjoy",
+      "candidate": "killfeed_h33_face",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\killjoy.png",
+      "source_sha256": "7428ea24fc5b4d9f101254627d505b864b3bbc4465e57cf065c505ec0cc842ed",
+      "calibration_cards": 1,
+      "shape": [
+        26,
+        39,
+        4
+      ],
+      "file": "killjoy.png",
+      "sha256": "a404a0a534bbf5c2dccf04082eb89510675ebd0176f998c2a772ee9c9c3ca761",
+      "source_url": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/killfeedportrait.png",
+      "resize_wh": [
+        66,
+        33
+      ],
+      "crop_xywh": [
+        13,
+        3,
+        39,
+        26
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "miks",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\miks.png",
+      "source_sha256": "35a196a5fb6dbccd5235b4bfbfe951864e1fc2b0744305a42f178e119aa95713",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "miks.png",
+      "sha256": "f41e077c8e179ef48ee4a4c50a0ee1a8f0faa91af5340bb4970a5d6185935b4c",
+      "source_url": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "neon",
+      "candidate": "killfeed_focus_h32_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\neon.png",
+      "source_sha256": "2beabc17b6076d0513ae259a65e0e4dfd3a54f8cf81c9e138255da3a2a36c63d",
+      "calibration_cards": 36,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "neon.png",
+      "sha256": "28f0e5ca87830bccb26b6716ea7c38a3bcacdbe2643b0c6ddbd17f01daccac86",
+      "source_url": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/killfeedportrait.png",
+      "resize_wh": [
+        64,
+        32
+      ],
+      "crop_xywh": [
+        20,
+        8,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "omen",
+      "candidate": "killfeed_focus_h32_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\omen.png",
+      "source_sha256": "78fd4d0cc7c87b19dd0c5aea7d1b6346be64d9fef12b2e3713f7345560352718",
+      "calibration_cards": 52,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "omen.png",
+      "sha256": "e135829527d5f2aa231201ccb2cc09b1d3faff3ab969829eee92dfb3228c468d",
+      "source_url": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/killfeedportrait.png",
+      "resize_wh": [
+        64,
+        32
+      ],
+      "crop_xywh": [
+        20,
+        8,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "phoenix",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\phoenix.png",
+      "source_sha256": "7a2308e5bf1a0eb30c905531c7c45b933d66a34491493ed3a8fee1493cb24aec",
+      "calibration_cards": 5,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "phoenix.png",
+      "sha256": "986195392d675cfaa3cbf86b0b85f557d2104c2a1b0f15ade738688f91bcaf4c",
+      "source_url": "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "raze",
+      "candidate": "killfeed_focus_h34_32x20",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\raze.png",
+      "source_sha256": "c8e015b5118f31d56f94205607d2c29ec85a82a821750287cf707fe07393610f",
+      "calibration_cards": 15,
+      "shape": [
+        20,
+        32,
+        4
+      ],
+      "file": "raze.png",
+      "sha256": "3e0740193a09f28a1a189aac1af877ffe327033b235b9a461ebbfda9d1d1980e",
+      "source_url": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/killfeedportrait.png",
+      "resize_wh": [
+        68,
+        34
+      ],
+      "crop_xywh": [
+        18,
+        7,
+        32,
+        20
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "reyna",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\reyna.png",
+      "source_sha256": "febfa0c424d345868bff9dbe7c7964b85e1ab892d0c32491651f875e93391964",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "reyna.png",
+      "sha256": "652c23c919a3e8c54513941e6dd0d9ab857419540bd5cc2f9b8fa09882b8e428",
+      "source_url": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "sage",
+      "candidate": "killfeed_focus_h35_40x24",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\sage.png",
+      "source_sha256": "a88007a75b25fa0f025451d42cece84f75f42ef4fd99f8a670f3292ffab06a69",
+      "calibration_cards": 7,
+      "shape": [
+        24,
+        40,
+        4
+      ],
+      "file": "sage.png",
+      "sha256": "7fa9e02af9ad2cc43f1e518ce40c66559e473a4ce90a723ebb5476dad7faeca0",
+      "source_url": "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        15,
+        5,
+        40,
+        24
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "skye",
+      "candidate": "killfeed_focus_h32_32x20",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\skye.png",
+      "source_sha256": "2ea476fdf114c9afe6edf14f04a67897d366a1c2a23b344deaf6d29f1883ed6c",
+      "calibration_cards": 15,
+      "shape": [
+        20,
+        32,
+        4
+      ],
+      "file": "skye.png",
+      "sha256": "9815e786ae49bd534bc929b97395ae385b0ff196f5badf20d33e17fb6eb08b9e",
+      "source_url": "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/killfeedportrait.png",
+      "resize_wh": [
+        64,
+        32
+      ],
+      "crop_xywh": [
+        16,
+        6,
+        32,
+        20
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "sova",
+      "candidate": "killfeed_focus_h32_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\sova.png",
+      "source_sha256": "50fb243b9f4a9241079d9ccb9fb3504a6d017a43abcc37fa0e6574d58fb167c7",
+      "calibration_cards": 6,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "sova.png",
+      "sha256": "e798cfdb8d1ce2d9a8dbe3e67a020a76726788e5f7096c26452abdb08ba6444e",
+      "source_url": "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/killfeedportrait.png",
+      "resize_wh": [
+        64,
+        32
+      ],
+      "crop_xywh": [
+        20,
+        8,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "tejo",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\tejo.png",
+      "source_sha256": "08a9dad8680bdbfbca917ef9d1e04f2d21ff94081301539505b155bf2ae19a85",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "tejo.png",
+      "sha256": "89232230464cd68ff9a30f8421eb5e32b6609183b8580a6867eb2cf92e968b80",
+      "source_url": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "veto",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\veto.png",
+      "source_sha256": "45a4f18c4019b2cce0e5ffd20abd74606fd3f7f471a38540b9d12a2dc8896144",
+      "calibration_cards": 0,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "veto.png",
+      "sha256": "3af156bc8f94109e694997c8cce6caa89d9d07dcb0eeb16139c9db54260f1b22",
+      "source_url": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "viper",
+      "candidate": "killfeed_focus_h35_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\viper.png",
+      "source_sha256": "45e529817c096c29a76c9d89345ac0bfdf1996fad75dd74f0e012267169969f5",
+      "calibration_cards": 32,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "viper.png",
+      "sha256": "faeb82300b419c69b1e23f714bc4de604d3bc8efc93a4355d88cf18a6651ec32",
+      "source_url": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/killfeedportrait.png",
+      "resize_wh": [
+        70,
+        35
+      ],
+      "crop_xywh": [
+        23,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "vyse",
+      "candidate": "killfeed_focus_h34_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\vyse.png",
+      "source_sha256": "c4372d6df131a49de2a88feacb765569a2843e7ae9d64f27fe1bf067375b5f9b",
+      "calibration_cards": 8,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "vyse.png",
+      "sha256": "165177c6b03333b9e99e32dfa6f259cd969db2cf699aa2475d37a704ef12be06",
+      "source_url": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/killfeedportrait.png",
+      "resize_wh": [
+        68,
+        34
+      ],
+      "crop_xywh": [
+        22,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "waylay",
+      "candidate": "killfeed_h38_face",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\waylay.png",
+      "source_sha256": "46e5cb884bf50462a5112157ad62b50519e44949f6be3f052de4a9f014c939bb",
+      "calibration_cards": 8,
+      "shape": [
+        30,
+        45,
+        4
+      ],
+      "file": "waylay.png",
+      "sha256": "e781660fc14bdfe0eefbf03a6f1e68be51ce6e9d3c74a16748b75b3e26b92b30",
+      "source_url": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/killfeedportrait.png",
+      "resize_wh": [
+        76,
+        38
+      ],
+      "crop_xywh": [
+        15,
+        4,
+        45,
+        30
+      ],
+      "interpolation": "INTER_AREA"
+    },
+    {
+      "agent": "yoru",
+      "candidate": "killfeed_focus_h34_24x16",
+      "source": "killfeed",
+      "source_file": "data\\reference\\agent_hud_icons\\killfeed\\yoru.png",
+      "source_sha256": "5801051f0ee14380ed56c63bbd28ba3e8319790b8d910817a2ea45ca4727cff6",
+      "calibration_cards": 16,
+      "shape": [
+        16,
+        24,
+        4
+      ],
+      "file": "yoru.png",
+      "sha256": "83c553cbff40c6936ce932de50d05b1d00a3b9558d0b173e603ef1857f752ee3",
+      "source_url": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/killfeedportrait.png",
+      "resize_wh": [
+        68,
+        34
+      ],
+      "crop_xywh": [
+        22,
+        9,
+        24,
+        16
+      ],
+      "interpolation": "INTER_AREA"
+    }
+  ],
+  "selection": "Per-agent maximum calibration correct count, then worst and median top score; evaluation frames unused for selection. Unobserved agents use the globally strongest calibration geometry for the constrained source collection; see candidate.",
+  "label_sha256": "622b01fe84fc88d4044c6bfc41e50e317d14ea618b4274b8aa91ab1c391c0448",
+  "quality": {
+    "24_09/calibration": {
+      "positive": 90,
+      "correct": 90,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "24_09/evaluation": {
+      "positive": 100,
+      "correct": 100,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "24_09/all": {
+      "positive": 190,
+      "correct": 190,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "25_09/calibration": {
+      "positive": 100,
+      "correct": 100,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "25_09/evaluation": {
+      "positive": 100,
+      "correct": 100,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "25_09/all": {
+      "positive": 200,
+      "correct": 200,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "30_09/calibration": {
+      "positive": 100,
+      "correct": 100,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "30_09/evaluation": {
+      "positive": 100,
+      "correct": 100,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "30_09/all": {
+      "positive": 200,
+      "correct": 200,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "all/calibration": {
+      "positive": 290,
+      "correct": 290,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "all/evaluation": {
+      "positive": 300,
+      "correct": 300,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    },
+    "all/all": {
+      "positive": 590,
+      "correct": 590,
+      "wrong_positive": 0,
+      "abstained": 0,
+      "negative_fp": 0
+    }
+  },
+  "live_template_count": 29,
+  "mirrored_variants": 58,
+  "note": "One fixed API killfeed face template per agent; only mirrored orientation is duplicated. Selected on alternating calibration frames, evaluated on the other frames. 19 agents appear in the complete three-recording sample; ten others remain unmeasured.",
+  "artwork_note": "Original Riot Games artwork, retrieved from the public unofficial Valorant-API. Original URLs and SHA256 hashes are retained."
+}

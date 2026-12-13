@@ -1,0 +1,151 @@
+{
+  "source": "https://valorant.gs/",
+  "build": "13.08.00.5627607",
+  "assets": [
+    {
+      "weapon": "odin",
+      "url": "https://cdn.source.gs/valorant/img/odin-kill-60be16.webp",
+      "sha256": "98c178d29c4d6b05e8a8c50fc9dc5a05ebd678fbc8c2d04035be8b9b77a3b67b"
+    },
+    {
+      "weapon": "ares",
+      "url": "https://cdn.source.gs/valorant/img/ares-kill-48b0fd.webp",
+      "sha256": "a3849568d1e3649f63d18f2b357065b6c850809e707539c0d721a5900f272986"
+    },
+    {
+      "weapon": "vandal",
+      "url": "https://cdn.source.gs/valorant/img/vandal-kill-8a9259.webp",
+      "sha256": "c5a7a818cc64f365ab58e50c1d2beeaa07b7e8d15317dd06af6b39d38068bf7f"
+    },
+    {
+      "weapon": "warden",
+      "url": "https://cdn.source.gs/valorant/img/warden-kill-5e74d1.webp",
+      "sha256": "e107bfa1d75a46ece51849f96b5039674cadb132cd9579c90948ae99545e6c57"
+    },
+    {
+      "weapon": "bulldog",
+      "url": "https://cdn.source.gs/valorant/img/bulldog-kill-6082be.webp",
+      "sha256": "1ad2df68597a39b52cd1fe9842df60d21ee8fd8437aa0ef480abfa09cfb8cbae"
+    },
+    {
+      "weapon": "phantom",
+      "url": "https://cdn.source.gs/valorant/img/phantom-kill-bae5e1.webp",
+      "sha256": "4c6348425ba5a40bedb8e12b238dce314016c0b3acb3e2210919cd6e0c51265f"
+    },
+    {
+      "weapon": "judge",
+      "url": "https://cdn.source.gs/valorant/img/judge-kill-db8db7.webp",
+      "sha256": "7d4e9bfd1e21879debb5481d750e0ea86559aeda69f440212e6be59de8ab5d71"
+    },
+    {
+      "weapon": "bucky",
+      "url": "https://cdn.source.gs/valorant/img/bucky-kill-ea5176.webp",
+      "sha256": "7fceb2e86b4d8ef463a20f27a5ce2014ec2425b109f2ca9bba29aa2369969e64"
+    },
+    {
+      "weapon": "frenzy",
+      "url": "https://cdn.source.gs/valorant/img/frenzy-kill-72b2fb.webp",
+      "sha256": "05c4c3c9a50e58b53e27697c3630b2242e640d323311dfcfffbb2bfc3e7e8e7c"
+    },
+    {
+      "weapon": "classic",
+      "url": "https://cdn.source.gs/valorant/img/classic-kill-36914e.webp",
+      "sha256": "99666661ecf4fcc974a22611e0aa24f75dd3690814861e864f4b5c3604221b64"
+    },
+    {
+      "weapon": "bandit",
+      "url": "https://cdn.source.gs/valorant/img/bandit-kill-635de0.webp",
+      "sha256": "d970e4ca5fc9a03e0a95e2cfc2872e06791e122af808b84564f32d63b01aff4a"
+    },
+    {
+      "weapon": "ghost",
+      "url": "https://cdn.source.gs/valorant/img/ghost-kill-24e3e1.webp",
+      "sha256": "dfebdc544df2dbb4c1aa06c1d88d7aa428ce963255ac28d8808bc1a50038f962"
+    },
+    {
+      "weapon": "sheriff",
+      "url": "https://cdn.source.gs/valorant/img/sheriff-kill-b7603a.webp",
+      "sha256": "fdee58fdc977a1b29af39b6a4d30e4a2045f55cb6a0a5ff86a82f5dd1610a031"
+    },
+    {
+      "weapon": "shorty",
+      "url": "https://cdn.source.gs/valorant/img/shorty-kill-473dcf.webp",
+      "sha256": "a6df7094890dcd162490cf4c2162bf0c72083c8bc155b5c3594c5625efb9e27f"
+    },
+    {
+      "weapon": "operator",
+      "url": "https://cdn.source.gs/valorant/img/operator-kill-78df1e.webp",
+      "sha256": "29505fd9f9ef890d87fd8b120ca2565138ee6fef6448b6abf14e9a03d251938b"
+    },
+    {
+      "weapon": "guardian",
+      "url": "https://cdn.source.gs/valorant/img/guardian-kill-84da88.webp",
+      "sha256": "f390eac5231dea3b32b1fa9b06f09e30928142c0fd9417a53890bab9ae439b0b"
+    },
+    {
+      "weapon": "outlaw",
+      "url": "https://cdn.source.gs/valorant/img/outlaw-kill-585c89.webp",
+      "sha256": "5535c557012719d83c9d7fbc4e8d91b48e1b5c23d453541bfee5e0498d9d605c"
+    },
+    {
+      "weapon": "marshal",
+      "url": "https://cdn.source.gs/valorant/img/marshal-kill-179b3a.webp",
+      "sha256": "f1022b6bda694027e3abbf247d86692ef69005804fe086f278526a9364ee67ce"
+    },
+    {
+      "weapon": "spectre",
+      "url": "https://cdn.source.gs/valorant/img/spectre-kill-113a54.webp",
+      "sha256": "6311d4a0ed8a9107abb229c6f34920692f1f8d4926e46bc7c0fbfb3f408bb74b"
+    },
+    {
+      "weapon": "stinger",
+      "url": "https://cdn.source.gs/valorant/img/stinger-kill-181fa0.webp",
+      "sha256": "0c9a8ab144867f06a60f8c6204a064cdbb3642a33d31d192575684be33ad309a"
+    },
+    {
+      "weapon": "melee",
+      "url": "https://cdn.source.gs/valorant/img/melee-kill-d66dd9.webp",
+      "sha256": "53d308a6a3df217ba7a767f85d5d4fa115945a949fe5f78bbe1ca2998dee1b2c"
+    }
+  ],
+  "armor": [
+    {
+      "armor": "light",
+      "url": "https://cdn.source.gs/valorant/img/light-armor-gear-6ab6fb.webp",
+      "sha256": "0486354dac47c84427b121eb2d604d22029113bbcb14191eb0a1a135b1a1cdb7"
+    },
+    {
+      "armor": "regen",
+      "url": "https://cdn.source.gs/valorant/img/regen-shield-gear-117439.webp",
+      "sha256": "e5fb2d8d2a9f388f98399c503b83149673e633d6dd8ea8f22070f5ec0b02479c"
+    },
+    {
+      "armor": "heavy",
+      "url": "https://cdn.source.gs/valorant/img/heavy-armor-gear-bbd90a.webp",
+      "sha256": "2c1921aeee5244f7e0c806a4ab2dcb3f85e5f62b88b8d3f00f3db1d0a3cc03d9"
+    }
+  ],
+  "calibrated_assets": [
+    {
+      "weapon": "classic",
+      "file": "calibrated_live/classic.png",
+      "sha256": "842669c022e4a1d0bb5be76c3f6c85aa3bab7c68951aad3e0b9c68f5e66fe256",
+      "timestamp_s": 88,
+      "slot": 7
+    },
+    {
+      "weapon": "ghost",
+      "file": "calibrated_live/ghost.png",
+      "sha256": "8e2d53b8a436e2866704161686122cd333256174ee2838e7621819c8725d3a31",
+      "timestamp_s": 88,
+      "slot": 5
+    },
+    {
+      "weapon": "bandit",
+      "file": "calibrated_live/bandit.png",
+      "sha256": "ee50ab9d24d282398c5a3a879406a58470092e6ca161488b2ff086099fe013ca",
+      "timestamp_s": 3320,
+      "slot": 6
+    }
+  ]
+}

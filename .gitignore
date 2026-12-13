@@ -1,0 +1,58 @@
+# Local environment, credentials and editor state
+/.idea/
+/.vscode/
+/.venv/
+.env
+.env.*
+!.env.example
+!.env.sample
+.DS_Store
+Thumbs.db
+
+# Python builds, test runs and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+/htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Local recordings, training crops, downloaded models and generated reports
+/data/raw/
+/data/extracted/
+/data/analysis/
+/data/reports/
+/data/labels/
+/data/hud_samples/
+/data/minimaps/
+/data/output/
+/data/cache/
+/models/
+/temp/
+/work/
+/tools/yt-dlp.exe
+*.mp4
+*.mkv
+*.webm
+*.part
+*.log
+
+# Keep source artwork, runtime templates and reviewed fixtures in Git
+*.png
+!/assets/**/*.png
+!/data/reference/**/*.png
+!/test/fixtures/**/*.png
+/data/reference/map_png/**/*.aux.xml
+
+# Private working notes and local security reviews
+/docs/local/
+*.local.md
+/docs/security_audit_*.md
+/docs/security_fixes_*.md
+/docs/vct_*_analysis.md
+/docs/vct_*_scorecard.md

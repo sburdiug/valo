@@ -1,0 +1,26 @@
+{
+  "balance_patch": "13.08",
+  "weapons": {
+    "classic": {"name": "Classic", "cost_credits": 0},
+    "shorty": {"name": "Shorty", "cost_credits": 300},
+    "frenzy": {"name": "Frenzy", "cost_credits": 450},
+    "ghost": {"name": "Ghost", "cost_credits": 500},
+    "bandit": {"name": "Bandit", "cost_credits": 600},
+    "sheriff": {"name": "Sheriff", "cost_credits": 800},
+    "stinger": {"name": "Stinger", "cost_credits": 1100},
+    "spectre": {"name": "Spectre", "cost_credits": 1600},
+    "bucky": {"name": "Bucky", "cost_credits": 850},
+    "judge": {"name": "Judge", "cost_credits": 1850},
+    "bulldog": {"name": "Bulldog", "cost_credits": 2050},
+    "guardian": {"name": "Guardian", "cost_credits": 2250},
+    "phantom": {"name": "Phantom", "cost_credits": 2900},
+    "vandal": {"name": "Vandal", "cost_credits": 2900},
+    "warden": {"name": "Warden", "cost_credits": 2900},
+    "marshal": {"name": "Marshal", "cost_credits": 950},
+    "outlaw": {"name": "Outlaw", "cost_credits": 2400},
+    "operator": {"name": "Operator", "cost_credits": 4700},
+    "ares": {"name": "Ares", "cost_credits": 1600},
+    "odin": {"name": "Odin", "cost_credits": 3200},
+    "melee": {"name": "Melee", "cost_credits": 0}
+  }
+}

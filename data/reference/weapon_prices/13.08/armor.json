@@ -1,0 +1,25 @@
+{
+  "balance_patch": "13.08",
+  "armor": {
+    "none": {
+      "name": "No armor",
+      "cost_credits": 0,
+      "shield_capacity": 0
+    },
+    "light": {
+      "name": "Light Armor",
+      "cost_credits": 400,
+      "shield_capacity": 25
+    },
+    "regen": {
+      "name": "Regen Shield",
+      "cost_credits": 650,
+      "shield_capacity": 25
+    },
+    "heavy": {
+      "name": "Heavy Armor",
+      "cost_credits": 1000,
+      "shield_capacity": 50
+    }
+  }
+}

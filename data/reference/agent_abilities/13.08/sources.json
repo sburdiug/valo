@@ -1,0 +1,1198 @@
+{
+  "schema_version": 1,
+  "checked_through": "13.08",
+  "retrieved_on": "2026-10-19",
+  "review_status": "sourced_with_explicit_missing_upstream_fields",
+  "notes": [
+    "Initial snapshot captured from build 13.08; future snapshots are created only when tracked mechanics or costs change.",
+    "Official 13.06 and 13.08 notes announce no relevant cost/capacity changes relative to reported Champions patch 13.05; this is patch-note compatibility, not a historical game-file diff.",
+    "Names and slots are joined by UUID between Valorant-API and valorant.gs.",
+    "Missing inherited charge counts and missing prices are flagged for review; zero is not substituted for unknown prices.",
+    "Credit cost is per purchased charge; free guaranteed charges and shared resources are separate.",
+    "Resource, shared-star, icon-charge and ammunition HUDs need separate visual calibration."
+  ],
+  "sources": [
+    {
+      "url": "https://valorant-api.com/v1/agents?isPlayableCharacter=true&language=en-US",
+      "sha256": "996e0609da0726f34a8781e1e2b5338694b1588d6a8599e61c6b1b7d78e87399",
+      "fields": [
+        "agent names",
+        "ability names",
+        "API slots",
+        "icon URLs"
+      ]
+    },
+    {
+      "url": "https://valorant.gs/api/v1/agents/",
+      "sha256": "cb1c9992c69268253795191294b33121a715863ed42cfc8ee62d02cb82bf3b4b",
+      "build": "13.08.00.5627607",
+      "fields": [
+        "prices",
+        "explicit charge capacities",
+        "ultimate points",
+        "cooldowns",
+        "guaranteed charges"
+      ]
+    },
+    {
+      "url": "https://valorant.gs/data/",
+      "fields": [
+        "API schema and extraction/reuse provenance"
+      ]
+    },
+    {
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+      "fields": [
+        "Phoenix 6 to 7"
+      ]
+    },
+    {
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+      "fields": [
+        "no announced changes to tracked costs/capacities"
+      ]
+    },
+    {
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+      "fields": [
+        "no announced changes to tracked costs/capacities"
+      ]
+    },
+    {
+      "url": "https://github.com/Grenish/valorant-api/blob/main/valorant-agent.json",
+      "sha256": "029bd541a924da4fa06bee9d22b116a0ce1b2baee2c096546e6ea442deb1cec8",
+      "fields": [
+        "explicitly flagged fallback price where current extractor has no value"
+      ]
+    }
+  ],
+  "compatible_game_patches": [
+    "13.02",
+    "13.04",
+    "13.05",
+    "13.06",
+    "13.08"
+  ],
+  "tournament_profile": {
+    "name": "Champions Shanghai 2026",
+    "game_patch": "13.05",
+    "patch_status": "reported_by_user_and_community",
+    "balance_snapshot": "13.08"
+  },
+  "snapshot_kind": "initial_captured_balance_baseline",
+  "source_build": "13.08.00.5627607",
+  "source_extracted_on": "2026-10-14",
+  "balance_patch": "13.08",
+  "agents": {
+    "astra": {
+      "uuid": "41fb69c1-4189-7b37-f117-bcaf1e96f1bf",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "shared_pool",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/astra/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "shared_pool",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/astra/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "shared_pool",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/astra/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "breach": {
+      "uuid": "5f8d3a7f-467b-97f3-062c-13acf203c006",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/breach/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/breach/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/breach/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "brimstone": {
+      "uuid": "9f0d8ba9-4140-b941-57d3-a7ad57c6b417",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/brimstone/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/brimstone/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/brimstone/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "chamber": {
+      "uuid": "22697a3d-45bf-8dd7-4fec-84a9e28c69d7",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/chamber/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/chamber/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/chamber/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "clove": {
+      "uuid": "1dbf2edd-4729-0984-3115-daa5eed44993",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/clove/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/clove/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/clove/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "cypher": {
+      "uuid": "117ed9e3-49f3-6512-3ccf-0cada7e3823b",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/cypher/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/cypher/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/cypher/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "deadlock": {
+      "uuid": "cc8b64c8-4b25-4ff9-6e7f-37b4da43d235",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/deadlock/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/deadlock/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/deadlock/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "fade": {
+      "uuid": "dade69b4-4f5a-8528-247b-219e5a1facd6",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/fade/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/fade/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/fade/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "gekko": {
+      "uuid": "e370fa57-4757-3604-3648-499e1f642d3f",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "source_url": "https://valorant.gs/agents/gekko/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "source_url": "https://valorant.gs/agents/gekko/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/gekko/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "harbor": {
+      "uuid": "95b78ed7-4637-86d9-7e41-71ba8c293152",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_single",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "inherited_single_charge_assumption",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/harbor/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/harbor/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/harbor/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "iso": {
+      "uuid": "0e38b510-41a8-5780-5e8f-568b2a4f2d6c",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/iso/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/iso/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/iso/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "jett": {
+      "uuid": "add6443a-41bd-e414-f6ad-e58d267f4e95",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/jett/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/jett/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/jett/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "kay_o": {
+      "uuid": "601dbbe7-43ce-be57-2a40-4abd24953621",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/kayo/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/kayo/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/kayo/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "killjoy": {
+      "uuid": "1e58de9c-4950-5125-93e9-a0aee9f98746",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/killjoy/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "needs_review_missing_upstream",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/killjoy/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/killjoy/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "miks": {
+      "uuid": "7c8a4701-4de6-9355-b254-e09bc2a34b72",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/miks/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/miks/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "source_url": "https://valorant.gs/agents/miks/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "neon": {
+      "uuid": "bb2a4828-46eb-8cd1-e765-15848195d751",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/neon/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/neon/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/neon/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "omen": {
+      "uuid": "8e253930-4c05-31dd-1b6c-968525494517",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/omen/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/omen/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/omen/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "phoenix": {
+      "uuid": "eb93336a-449b-9c1b-0a54-a891f7921d69",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/phoenix/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/phoenix/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/phoenix/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "raze": {
+      "uuid": "f94c3b30-42be-e959-889c-5aa313dba261",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/raze/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/raze/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/raze/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "reyna": {
+      "uuid": "a3bfb853-43b2-7238-a4f1-ad90e9e46bcc",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/reyna/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/reyna/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "shared_pool",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/reyna/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "sage": {
+      "uuid": "569fdd95-4d10-43ab-ca70-79becc718b46",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/sage/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/sage/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/sage/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "skye": {
+      "uuid": "6f2a04ca-43e0-be17-7f36-b3908627744d",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/skye/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/skye/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/skye/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "sova": {
+      "uuid": "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/sova/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/sova/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "source_url": "https://valorant.gs/agents/sova/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "tejo": {
+      "uuid": "b444168c-4e35-8076-db47-ef9bf368f384",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/tejo/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/tejo/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/tejo/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "veto": {
+      "uuid": "92eeef5d-43b5-1d4a-8d03-b3927a09034b",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/veto/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/veto/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/veto/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/92eeef5d-43b5-1d4a-8d03-b3927a09034b/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "viper": {
+      "uuid": "707eab51-4836-f488-046a-cda6bf494859",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/viper/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/viper/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/viper/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "vyse": {
+      "uuid": "efba5359-4016-a1e5-7626-b1ae76895940",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/vyse/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "source_url": "https://valorant.gs/agents/vyse/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "source_url": "https://valorant.gs/agents/vyse/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "waylay": {
+      "uuid": "df1cb487-4902-002e-5c17-d28e83e78588",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/grenade/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/waylay/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ability1/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/waylay/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ability2/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "implicit_free_signature",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/waylay/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/df1cb487-4902-002e-5c17-d28e83e78588/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    },
+    "yoru": {
+      "uuid": "7f94d92c-4234-0a36-9646-3a87eb8b5c89",
+      "abilities": {
+        "C": {
+          "api_slot": "Grenade",
+          "icon_url": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/grenade/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/yoru/"
+        },
+        "Q": {
+          "api_slot": "Ability1",
+          "icon_url": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ability1/displayicon.png",
+          "mechanics_status": "needs_review_inherited_or_shared",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "review_seed_missing_upstream_override",
+          "free_charges_per_round": null,
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/yoru/"
+        },
+        "E": {
+          "api_slot": "Ability2",
+          "icon_url": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ability2/displayicon.png",
+          "mechanics_status": "extracted_build_13.08",
+          "price_status": "extracted_build_13.08",
+          "capacity_source": "ability_blueprint_or_tuning",
+          "cooldown_s": null,
+          "source_url": "https://valorant.gs/agents/yoru/"
+        }
+      },
+      "ultimate": {
+        "slot": "X",
+        "icon_url": "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/abilities/ultimate/displayicon.png",
+        "points_source": "extracted_build_13.08"
+      }
+    }
+  }
+}

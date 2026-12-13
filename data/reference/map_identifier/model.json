@@ -1,0 +1,18 @@
+{
+  "labels": [
+    "abyss",
+    "ascent",
+    "bind",
+    "corrode",
+    "haven",
+    "lotus",
+    "split",
+    "summit",
+    "sunset"
+  ],
+  "score_threshold": 0.44450435042381287,
+  "margin_threshold": 0.0,
+  "std_threshold": 60,
+  "seed": 20260928,
+  "test_fraction": 0.2
+}

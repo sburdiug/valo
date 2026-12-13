@@ -1,0 +1,933 @@
+{
+  "balance_patch": "13.08",
+  "agents": {
+    "astra": {
+      "name": "Astra",
+      "resources": {
+        "stars": {
+          "max_charges": 5,
+          "cost_credits": 150,
+          "free_charges_per_round": 1
+        }
+      },
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Gravity Well",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "shared_resource",
+          "free_charges_per_round": 1,
+          "cooldown_s": 60
+        },
+        {
+          "slot": "Q",
+          "name": "Nova Pulse",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "shared_resource",
+          "free_charges_per_round": 1,
+          "cooldown_s": 60
+        },
+        {
+          "slot": "E",
+          "name": "Nebula  / Dissipate",
+          "max_charges": 2,
+          "cost_credits": 0,
+          "indicator": "shared_resource",
+          "free_charges_per_round": 2,
+          "cooldown_s": 35
+        }
+      ],
+      "ultimate": {
+        "name": "Astral Form / Cosmic Divide",
+        "points_required": 7
+      }
+    },
+    "breach": {
+      "name": "Breach",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Aftershock",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Flashpoint",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Fault Line",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 50
+        }
+      ],
+      "ultimate": {
+        "name": "Rolling Thunder",
+        "points_required": 8
+      }
+    },
+    "brimstone": {
+      "name": "Brimstone",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Stim Beacon",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Incendiary",
+          "max_charges": 1,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Sky Smoke",
+          "max_charges": 3,
+          "cost_credits": 100,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Orbital Strike",
+        "points_required": 8
+      }
+    },
+    "chamber": {
+      "name": "Chamber",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Trademark",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Headhunter",
+          "max_charges": 8,
+          "cost_credits": 100,
+          "indicator": "ammo"
+        },
+        {
+          "slot": "E",
+          "name": "Rendezvous",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 30
+        }
+      ],
+      "ultimate": {
+        "name": "Tour De Force",
+        "points_required": 8
+      }
+    },
+    "clove": {
+      "name": "Clove",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Pick-me-up",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Meddle",
+          "max_charges": 1,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Ruse",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 40
+        }
+      ],
+      "ultimate": {
+        "name": "Not Dead Yet",
+        "points_required": 8
+      }
+    },
+    "cypher": {
+      "name": "Cypher",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Trapwire",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "icon_charges"
+        },
+        {
+          "slot": "Q",
+          "name": "Cyber Cage",
+          "max_charges": 2,
+          "cost_credits": 100,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Spycam",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 15
+        }
+      ],
+      "ultimate": {
+        "name": "Neural Theft",
+        "points_required": 7
+      }
+    },
+    "deadlock": {
+      "name": "Deadlock",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Barrier Mesh",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Sonic Sensor",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "GravNet",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Annihilation",
+        "points_required": 7
+      }
+    },
+    "fade": {
+      "name": "Fade",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Prowler",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Seize",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Haunt",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 50
+        }
+      ],
+      "ultimate": {
+        "name": "Nightfall",
+        "points_required": 8
+      }
+    },
+    "gekko": {
+      "name": "Gekko",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Mosh Pit",
+          "max_charges": 1,
+          "cost_credits": 250,
+          "indicator": "pips",
+          "cooldown_s": 15
+        },
+        {
+          "slot": "Q",
+          "name": "Wingman",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips",
+          "cooldown_s": 15
+        },
+        {
+          "slot": "E",
+          "name": "Dizzy",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Thrash",
+        "points_required": 8
+      }
+    },
+    "harbor": {
+      "name": "Harbor",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Storm Surge",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "High Tide",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Cove",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 30
+        }
+      ],
+      "ultimate": {
+        "name": "Reckoning",
+        "points_required": 7
+      }
+    },
+    "iso": {
+      "name": "Iso",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Contingency",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Undercut",
+          "max_charges": 2,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Double Tap",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Kill Contract",
+        "points_required": 7
+      }
+    },
+    "jett": {
+      "name": "Jett",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Cloudburst",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Updraft",
+          "max_charges": 1,
+          "cost_credits": 150,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Tailwind",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Blade Storm",
+        "points_required": 8
+      }
+    },
+    "kay_o": {
+      "name": "KAY/O",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "FRAG/ment",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "FLASH/drive",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "ZERO/point",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 50
+        }
+      ],
+      "ultimate": {
+        "name": "NULL/cmd",
+        "points_required": 8
+      }
+    },
+    "killjoy": {
+      "name": "Killjoy",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Nanoswarm",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "ALARMBOT",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "TURRET",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Lockdown",
+        "points_required": 9
+      }
+    },
+    "miks": {
+      "name": "Miks",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "M-pulse",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Harmonize",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Waveform",
+          "max_charges": null,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "cooldown_s": 40
+        }
+      ],
+      "ultimate": {
+        "name": "Bassquake",
+        "points_required": 8
+      }
+    },
+    "neon": {
+      "name": "Neon",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Fast Lane",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Relay Bolt",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "High Gear",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "resource",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Overdrive",
+        "points_required": 8
+      }
+    },
+    "omen": {
+      "name": "Omen",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Shrouded Step",
+          "max_charges": 2,
+          "cost_credits": 100,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Paranoia",
+          "max_charges": 1,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Dark Cover",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 40
+        }
+      ],
+      "ultimate": {
+        "name": "From the Shadows",
+        "points_required": 7
+      }
+    },
+    "phoenix": {
+      "name": "Phoenix",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Blaze",
+          "max_charges": 1,
+          "cost_credits": 150,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Hot Hands",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Curveball",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Run it Back",
+        "points_required": 7
+      }
+    },
+    "raze": {
+      "name": "Raze",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Boom Bot",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Blast Pack",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Paint Shells",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Showstopper",
+        "points_required": 8
+      }
+    },
+    "reyna": {
+      "name": "Reyna",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Leer",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Devour",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "shared_resource",
+          "free_charges_per_round": 1
+        },
+        {
+          "slot": "E",
+          "name": "Dismiss",
+          "max_charges": 2,
+          "cost_credits": 0,
+          "indicator": "shared_resource",
+          "shares_charges_with": "Q"
+        }
+      ],
+      "ultimate": {
+        "name": "Empress",
+        "points_required": 7
+      }
+    },
+    "sage": {
+      "name": "Sage",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Barrier Orb",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Slow Orb",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Healing Orb",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 45
+        }
+      ],
+      "ultimate": {
+        "name": "Resurrection",
+        "points_required": 7
+      }
+    },
+    "skye": {
+      "name": "Skye",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Regrowth",
+          "max_charges": 1,
+          "cost_credits": 150,
+          "indicator": "resource"
+        },
+        {
+          "slot": "Q",
+          "name": "Trailblazer",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Guiding Light",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 50
+        }
+      ],
+      "ultimate": {
+        "name": "Seekers",
+        "points_required": 8
+      }
+    },
+    "sova": {
+      "name": "Sova",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Owl Drone",
+          "max_charges": 1,
+          "cost_credits": 400,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Shock Bolt",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Recon Bolt",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 50
+        }
+      ],
+      "ultimate": {
+        "name": "Hunter's Fury",
+        "points_required": 8
+      }
+    },
+    "tejo": {
+      "name": "Tejo",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Stealth Drone",
+          "max_charges": 1,
+          "cost_credits": 400,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Special Delivery",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Guided Salvo",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Armageddon",
+        "points_required": 9
+      }
+    },
+    "veto": {
+      "name": "Veto",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Crosscut",
+          "max_charges": 2,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Chokehold",
+          "max_charges": null,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Interceptor",
+          "max_charges": null,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 45
+        }
+      ],
+      "ultimate": {
+        "name": "Evolution",
+        "points_required": 7
+      }
+    },
+    "viper": {
+      "name": "Viper",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Snake Bite",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "resource"
+        },
+        {
+          "slot": "Q",
+          "name": "Poison Cloud",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "resource"
+        },
+        {
+          "slot": "E",
+          "name": "Toxic Screen",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "resource",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Viper's Pit",
+        "points_required": 9
+      }
+    },
+    "vyse": {
+      "name": "Vyse",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Razorvine",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Shear",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips",
+          "cooldown_s": 20
+        },
+        {
+          "slot": "E",
+          "name": "Arc Rose",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1,
+          "cooldown_s": 20
+        }
+      ],
+      "ultimate": {
+        "name": "Steel Garden",
+        "points_required": 8
+      }
+    },
+    "waylay": {
+      "name": "Waylay",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "Saturate",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "Lightspeed",
+          "max_charges": 1,
+          "cost_credits": 300,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "Refract",
+          "max_charges": 1,
+          "cost_credits": 0,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "Convergent Paths",
+        "points_required": 8
+      }
+    },
+    "yoru": {
+      "name": "Yoru",
+      "abilities": [
+        {
+          "slot": "C",
+          "name": "FAKEOUT",
+          "max_charges": 1,
+          "cost_credits": 200,
+          "indicator": "pips"
+        },
+        {
+          "slot": "Q",
+          "name": "BLINDSIDE",
+          "max_charges": 2,
+          "cost_credits": 250,
+          "indicator": "pips"
+        },
+        {
+          "slot": "E",
+          "name": "GATECRASH",
+          "max_charges": 2,
+          "cost_credits": 150,
+          "indicator": "pips",
+          "free_charges_per_round": 1
+        }
+      ],
+      "ultimate": {
+        "name": "DIMENSIONAL DRIFT",
+        "points_required": 8
+      }
+    }
+  }
+}

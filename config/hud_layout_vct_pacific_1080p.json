@@ -1,0 +1,104 @@
+{
+  "profile": "vct_pacific_stage_2_1080p",
+  "mask_image": "assets/hud_layout_vct_pacific_1080p.png",
+  "references": {
+    "hud": "data/reference/hud_live_1080p.png",
+    "hud_card_templates": "data/reference/live_hud_cards",
+    "one_v_one_clutch_templates": "data/reference/one_v_one_clutch_panels",
+    "map_identifier": "data/reference/map_identifier",
+    "pre_round_hud": "data/reference/pre_round_hud.png",
+    "round_win": "data/reference/round_win.png",
+    "minimap": "data/reference/minimap_vct_pacific_1080p.png"
+  },
+  "frame": { "width": 1920, "height": 1080 },
+  "map": "any",
+  "timeout_gate": {
+    "templates": "data/reference/hud_reviewed",
+    "thresholds": { "timeout_hud": 0.41, "timeout_hud_alt": 0.42 }
+  },
+  "round_end_search": { "x": 680, "y": 200, "width": 580, "height": 130 },
+  "round_end_templates": [
+    {
+      "name": "round_win",
+      "reference": "data/reference/round_win.png",
+      "roi": { "x": 750, "y": 225, "width": 460, "height": 90 }
+    },
+    {
+      "name": "ace",
+      "reference": "data/reference/round_end_ace.png",
+      "roi": { "x": 870, "y": 225, "width": 180, "height": 90 }
+    },
+    {
+      "name": "flawless",
+      "reference": "data/reference/round_end_flawless.png",
+      "roi": { "x": 780, "y": 225, "width": 370, "height": 90 }
+    },
+    {
+      "name": "thrifty",
+      "reference": "data/reference/round_end_thrifty.png",
+      "roi": { "x": 810, "y": 225, "width": 320, "height": 90 }
+    },
+    {
+      "name": "clutch",
+      "reference": "data/reference/round_end_clutch.png",
+      "roi": { "x": 810, "y": 225, "width": 320, "height": 90 }
+    }
+  ],
+  "regions": {
+    "minimap": { "x": 34, "y": 39, "width": 389, "height": 390 },
+    "kill_feed": { "x": 1140, "y": 93, "width": 774, "height": 400 },
+    "left_score": { "x": 793, "y": 12, "width": 66, "height": 39 },
+    "left_team": { "x": 735, "y": 8, "width": 55, "height": 29 },
+    "right_team": { "x": 1144, "y": 8, "width": 56, "height": 29 },
+    "round_timer": { "x": 920, "y": 11, "width": 78, "height": 54 },
+    "right_score": { "x": 1062, "y": 12, "width": 66, "height": 39 },
+    "round_win_text": { "x": 760, "y": 235, "width": 440, "height": 80 },
+    "left_team_players": [
+      { "x": 15, "y": 549, "width": 313, "height": 93 },
+      { "x": 15, "y": 653, "width": 313, "height": 93 },
+      { "x": 16, "y": 760, "width": 313, "height": 93 },
+      { "x": 15, "y": 867, "width": 313, "height": 93 },
+      { "x": 16, "y": 970, "width": 313, "height": 93 }
+    ],
+    "right_team_players": [
+      { "x": 1590, "y": 550, "width": 313, "height": 93 },
+      { "x": 1590, "y": 654, "width": 313, "height": 93 },
+      { "x": 1591, "y": 761, "width": 313, "height": 93 },
+      { "x": 1590, "y": 868, "width": 313, "height": 93 },
+      { "x": 1591, "y": 971, "width": 313, "height": 93 }
+    ],
+    "pre_round_left_players": [
+      { "x": 13, "y": 782, "width": 938, "height": 55 },
+      { "x": 13, "y": 838, "width": 938, "height": 55 },
+      { "x": 13, "y": 896, "width": 938, "height": 55 },
+      { "x": 13, "y": 953, "width": 938, "height": 55 },
+      { "x": 13, "y": 1011, "width": 938, "height": 55 }
+    ],
+    "pre_round_right_players": [
+      { "x": 966, "y": 782, "width": 938, "height": 55 },
+      { "x": 966, "y": 838, "width": 938, "height": 55 },
+      { "x": 966, "y": 896, "width": 938, "height": 55 },
+      { "x": 966, "y": 953, "width": 938, "height": 55 },
+      { "x": 966, "y": 1011, "width": 938, "height": 55 }
+    ]
+  },
+  "live_game_gate": {
+    "minimum_cards": 7,
+    "rule": "Accept the standard minimap ROI when at least seven player cards are present."
+  },
+  "one_v_one_clutch_gate": {
+    "cards_present": 2,
+    "card_threshold": 0.4,
+    "max_cards_present": 2,
+    "structure_threshold": 0.33,
+    "structure_rois": [
+      { "x": 15, "y": 549, "width": 313, "height": 273 },
+      { "x": 1590, "y": 550, "width": 313, "height": 272 }
+    ],
+    "rule": "Accept 1v1 only when the fixed two-panel structure matches and no more than two ordinary player cards are detected."
+  },
+  "notes": {
+    "team_sides": "Left and right are visual HUD positions; attack and defense may switch.",
+    "future_extraction": "Each player card will later be subdivided into name, health, armor, weapon, credits, abilities, and ultimate status."
+  }
+}

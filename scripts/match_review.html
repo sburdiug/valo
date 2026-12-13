@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VALO · Разбор матча</title>
+<style>
+:root{color-scheme:dark;--bg:#0e0e11;--card:#1a1a1f;--line:#333337;--sub:#bcbac1;--ink:#fff8ed;--accent:#ff415e;--coral:#ff7188;--gold:#ffcc82}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.48 'Segoe UI',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header{width:min(1360px,94%);margin:auto}header,.row,.tabs,.spread,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.spread{justify-content:space-between}header{padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.brand b{font:32px/1 Impact,"Arial Black",sans-serif;letter-spacing:.5px;background:#ff435d;color:#101013;display:flex;align-items:center;padding-left:13px;gap:12px}.brand span{font-weight:700;letter-spacing:.3px}
+small,.muted,th,summary{color:var(--sub)}small{font-size:13px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,36px);font-weight:800;letter-spacing:-.7px}h2{font-size:20px;margin-bottom:12px}h3{font-size:16px}
+button,select{cursor:pointer;font:inherit;color:var(--ink);background:#212125;border:1px solid #47464b;padding:8px 13px}button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:2px solid white;outline-offset:3px}
+button[aria-pressed=true]{color:var(--ink);background:#351b24;border-color:var(--accent)}input{accent-color:var(--accent)}
+#maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:10px}
+#maps button{text-align:left;padding:9px 16px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}#maps small{grid-column:1/-1}
+#maps strong{font-size:17px}#maps b{font-size:16px;color:inherit}.scorehead{margin:8px 0 12px}.team0{color:var(--ink)}.team1{color:var(--coral)}
+.panel,.kpi{background:var(--card);border:1px solid var(--line);padding:18px;min-width:0}
+#kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.kpi{padding:9px 16px}.kpi b{display:block;font-size:24px;line-height:1.45;font-weight:650}
+.kpi small{display:block}.tabs{gap:26px;margin:8px 0 12px;border-bottom:1px solid var(--line)}
+.tabs button{padding:10px 0;background:none;color:var(--sub);border:0;border-bottom:3px solid transparent;border-radius:0;font-weight:600}
+.tabs button[aria-pressed=true]{color:var(--ink);background:none;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+.stack{display:grid;gap:14px;min-width:0}.map{width:100%;display:block;height:min(56vh,530px);object-fit:contain}
+.rounds{display:flex;gap:5px;margin:8px 0 18px;flex-wrap:wrap}.rounds button{flex:1;padding:7px 5px;min-width:30px;max-width:62px;font-weight:600;border:1px solid transparent;background:#212125;border-radius:0}
+.rounds .team0{background:#343439}.rounds .team1{background:#471724}.rounds button[aria-pressed=true]{border-color:white;color:white;box-shadow:0 0 0 1px white inset}.rounds button:nth-child(13){margin-left:10px}
+.eyebrow{font-size:12px;letter-spacing:1.3px;font-weight:650;color:var(--sub);text-transform:uppercase}.meta{font-size:14px;color:var(--sub);margin-top:5px}
+.note,details{font-size:14px;line-height:1.58;color:var(--sub)}.note{padding:12px 0 0}.note b{color:var(--ink)}
+summary{cursor:pointer}details{margin-top:18px;border-top:1px solid var(--line);padding:16px 0 38px}details p{max-width:980px;margin-top:8px}
+.item{border-top:1px solid var(--line);padding:12px 0}.item:first-child{border-top:0}.item:last-child{padding-bottom:0}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.pills button{padding:5px 9px;font-size:13px}
+#view{margin-bottom:14px}.small{font-size:13px}.list{overflow:auto;max-height:680px;padding-right:6px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th{font-size:13px;font-weight:500}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:0}td button{font-size:13px;padding:3px 7px}
+.playerlead{font-weight:650}.scrub{flex:1;min-width:120px}.filters{margin-bottom:12px}.gold{color:var(--gold)}.num{font-size:18px;font-weight:630}.empty{padding:24px 0;color:var(--sub)}[hidden]{display:none!important}.dots{color:var(--accent)}footer{margin-top:14px}.brand svg{display:block}
+#maps button{border:0;border-left:3px solid transparent;clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+#maps button:hover{background:#302529}
+#maps button[aria-pressed=true]{border-color:var(--accent);background:linear-gradient(115deg,#431b24 55%,#5d1a2a 55%,#411722 58%,#431b24 58%)}
+#maps button:focus-visible{outline-offset:-3px}
+#maps strong{font-weight:800;text-transform:uppercase;letter-spacing:1px}
+#maps b{font-size:19px}#source{overflow-wrap:anywhere}
+#origin{display:flex;align-items:center;gap:8px}
+#origin:before{content:"";width:20px;height:12px;transform:skew(-27deg);background:repeating-linear-gradient(90deg,var(--accent) 0 4px,transparent 4px 7px)}
+#kpis{background:var(--card);gap:0}.kpi{border:0;border-left:1px solid var(--line)}.kpi:first-child{border:0}
+.rounds button:hover{border-color:var(--coral)}.rounds button[aria-pressed=true]{color:#111115;background:var(--ink);box-shadow:none}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-pressed=true]{border-color:var(--accent)}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.tabs{gap:12px}.tabs button{font-size:14px}#kpis{grid-template-columns:1fr 1fr}.panel{padding:15px}}
+@media(max-width:560px){body{font-size:14px}header{gap:4px}#maps{grid-template-columns:1fr 1fr}#maps button{padding:10px;gap:2px}#maps strong,#maps b{font-size:14px}.kpi{padding:10px}.kpi b{font-size:20px}.tabs{gap:3px 12px}.row{gap:7px}select{max-width:100%}.rounds button{max-width:38px}.list{max-height:450px}}
+</style></head>
+<body><header><div class="brand"><b>VALO<svg viewBox="0 0 68 42" width="68" aria-hidden="true" fill="none" stroke="#17151a"><g opacity=".42"><circle cx="32" cy="23" r="13"/><circle cx="32" cy="23" r="23"/><circle cx="32" cy="23" r="32"/><path d="M0 23h68M32 0v42"/></g><path stroke-width="2.7" d="M2 42 15 29V16l17 10L52 7"/><g fill="#fff6e8"><circle cx="15" cy="16" r="3"/><circle cx="32" cy="26" r="3"/></g><path fill="#17151a" d="M44 8 54 5 51 15Z"/></svg></b><span>Разбор матча</span></div><small id="source"></small></header>
+<main>
+<nav id="maps" aria-label="Карты"></nav>
+<section class="scorehead spread"><div><h1 id="match"></h1><p id="subtitle" class="meta"></p></div><div id="origin" class="eyebrow"></div></section>
+<div id="kpis"></div>
+<nav id="sections" class="tabs" aria-label="Аналитика"></nav>
+<div id="view"></div>
+<details><summary>Как читать результаты и где возможны ошибки</summary>
+<p>Эти данные описывают то, что видно на трансляции. Счёт с пометкой «Проверено по видео» взят из отдельной разметки. Автоматический результат требует двух устойчивых показаний счёта, различающихся на одно очко. Пропущенный результат обозначен тире.</p>
+<p>На карте показаны только видимые живые игроки с однозначным ID и зоной. Линия прерывается при смене трека, телепорте, пропуске, скачке или переходе без прямого ребра. Уменьшенная частота точек нужна только для отрисовки. Пустое место не доказывает отсутствие игрока. Круги показывают наблюдаемые интервалы дыма. Золотой круг означает возможный one-way по опоре, видимость противника не проверена.</p>
+<p>Маршрут игрока требует трёх последовательных зон. Групповой переход требует минимум двух игроков на одном направленном ребре за пять секунд. Для старта нужны минимум четыре устойчивые позиции в первые 15 секунд. Числитель показывает разные раунды с повтором, знаменатель — раунды с подходящими наблюдениями на этой стороне. Частота выигрышей не доказывает эффективность приёма.</p>
+<p>Смена направления требует непрерывного движения хотя бы двух тех же игроков с одного фланга на другой за 2–40 секунд. Это повод посмотреть эпизод. Умысел, реакцию соперника и наличие фейка по этим данным установить нельзя.</p>
+<p>Киллы и ассисты считаются по видимой ленте с установленными игроками, смерти по HUD считаются отдельно. Изменение зарядов даёт кандидата в использование способности. Сопоставление повторяющихся объектов мини-карты не доказывает число применений.</p>
+<p>Для индивидуальной сверки закупок нужны показания всех десяти игроков. Отдельно показываем суммы с двух последних кадров прераунда, когда они совпадают у всех пяти карточек команды. Значения из справочника могут отличаться от версии игры на записи.</p>
+</details></main>
+<script>
+"use strict";
+const report=/*REPORT*/null;
+const $=id=>document.getElementById(id);
+function el(tag,cls="",text){
+ const node=document.createElement(tag); if(cls) node.className=cls;
+ if(text!==undefined) node.textContent=text; return node;
+}
+const txt=(text,cls="")=>el("span",cls,text);
+function button(label,fn,active){
+ const b=el("button","",label); b.onclick=fn;
+ if(active!==undefined)b.setAttribute("aria-pressed",active);return b;
+}
+function select(label,values,selected,change){
+ const s=el("select");s.setAttribute("aria-label",label);
+ for(const [key,value] of values)s.add(new Option(value,key,false,selected===key));
+ s.onchange=()=>change(s.value);return s;
+}
+function box(title,cls="panel"){
+ const n=el("div",cls);if(title)n.append(el("h2","",title));return n;
+}
+function line(...parts){const n=el("div","spread");n.append(...parts);return n}
+function note(text){return el("p","note",text)}
+function table(cols,rows){
+ const wrap=el("div","scroll"),t=el("table"),head=t.createTHead().insertRow(),body=t.createTBody();
+ for(const h of cols)head.append(el("th","",h));
+ for(const values of rows){const row=body.insertRow();for(const v of values)row.insertCell().append(v??"—")}
+ wrap.append(t);return wrap
+}
+function fmt(n){return n==null?"—":Math.round(n).toLocaleString("ru-RU")}
+function clock(s){return s==null?"—":new Date(Math.round(s)*1000).toISOString().slice(11,19)}
+function moment(s){return new Date(Math.round(s*1000)).toISOString().slice(11,23).replace(".",",")}
+function ratio(n,d){return !d?"—":n+" / "+d}
+const sideName=s=>({attack:"Атака",defense:"Защита",unknown:"Сторона не установлена"})[s]||"—";
+const score=s=>s?s.join(" : "):"—";
+
+let m,mi=0,section=0,n,filter="",person="",side="",kind="formations",selected=null;
+const teamClass=name=>name==null?"muted":"team"+m.teams.indexOf(name);
+const teamTag=name=>txt(name||"—",teamClass(name));
+const current=()=>m.rounds.find(r=>r.round===n);
+const onlyRound=arr=>arr.filter(p=>p.round===n);
+const buyFor=(i,num=n)=>m.economy.rounds.find(r=>r.round===num&&r.team===m.teams[i]);
+function kpi(title,value,sub){
+ const p=box(null,"kpi");p.append(el("small","",title),el("b","",value),el("small","",sub));return p
+}
+function setMap(i){
+ mi=i;m=report.maps[i];n=m.rounds[0].round;filter=person=side="";selected=null;kind="formations";
+ $("source").textContent=m.run.video;
+ $("maps").replaceChildren(...report.maps.map((v,j)=>{
+  const b=button("",()=>setMap(j),i===j);
+  b.append(el("small","",String(j+1).padStart(2,"0")+"   /   "+v.teams.join("  –  ")),
+           el("strong","",v.map[0].toUpperCase()+v.map.slice(1)),el("b","",score(v.final_score)));return b
+ }));
+ $("match").replaceChildren(teamTag(m.teams[0]),txt("   "+score(m.final_score)+"   "),teamTag(m.teams[1]));
+ const seen=m.rounds.filter(r=>r.samples);
+ $("subtitle").textContent=[m.winner?"Победитель · "+m.winner:"Последний доступный счёт",seen.length?clock(seen[0].start_s)+" – "+clock(seen.at(-1).end_s):"Нет наблюдений на мини-карте"].join("     /     ");
+ $("origin").textContent=m.source==="reviewed"?"Проверено по видео":"Фрагмент по HUD";
+ const c=m.coverage,p=m.patterns;
+ $("kpis").replaceChildren(kpi("Раунды с мини-картой",c.rounds_expected?ratio(c.rounds_seen,c.rounds_expected):c.rounds_seen,"С известным стартом · "+c.starts),
+   ...m.sides.map(team=>kpi(team.team+" · атака",ratio(team.attack_wins,team.attack_rounds),"Защита   "+ratio(team.defense_wins,team.defense_rounds))),
+   kpi("Повторяющиеся маршруты",p.player_routes.length+p.team_routes.length,p.team_routes.length+" групповых · "+p.player_routes.length+" личных"));
+ render();
+}
+function render(focus=null){
+ $("sections").replaceChildren(...["Раунды","Паттерны","Игроки","Экономика","Способности","Качество"].map((s,i)=>button(s,()=>{section=i;render()},section===i)));
+ $("view").replaceChildren([overview,patterns,players,economy,abilities,quality][section](focus));
+}
+function jump(num,focus=null){n=num;section=0;render(focus)}
+function mapPanel(highlight=[],focus=null){
+ const panel=box(),g=report.geometry[m.map],r=current();
+ if(!r.samples){panel.append(note("Мини-карта в этом раунде не подтверждена."));return panel}
+ if(!g){panel.append(note("Для этой карты нет размеченного графа."));return panel}
+ const paths=onlyRound(m.patterns.paths),smokes=onlyRound(m.smokes);
+ const colors=["#72ffda","#42b9ff","#d1f892","#85eaff","#b5a2ff","#ff8579","#ffcd73","#e788dd","#ffa968","#ffb5c3"];
+ const names=[...new Set(paths.map(p=>p.player))].sort();
+ const rosters=m.teams.map(team=>[...new Set(m.patterns.paths.filter(p=>p.team===team).map(p=>p.player))].sort());
+ const canvas=el("canvas","map"),ctx=canvas.getContext("2d"),img=new Image();
+ const [w,h]=g.size;canvas.width=w*3;canvas.height=h*3;ctx.scale(3,3);
+ canvas.setAttribute("aria-label","Наблюдаемые траектории раунда "+n);
+ const time=el("strong"),slider=el("input","scrub"),toggle=el("input");
+ slider.type="range";slider.min=r.start_s.toFixed(3);slider.max=r.end_s.toFixed(3);slider.step=".001";
+ slider.onkeydown=e=>{
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+   e.preventDefault();slider.value=+slider.value+(e.key==="ArrowLeft"?-.25:.25);paint()
+  }
+ };
+ slider.value=focus?.end_s??r.end_s;slider.setAttribute("aria-label","Момент записи");
+ toggle.type="checkbox";toggle.checked=true;
+ let who=focus?.players?.length===1&&names.includes(focus.players[0])?focus.players[0]:(focus?.team||"");
+ const chooser=select("Игрок",[["","Все игроки"],...m.teams.map(t=>[t,"Команда "+t]),...names.map(a=>[a,a])],who,x=>{who=x;paint()});
+ const label=el("label","small");label.append(toggle," Смоки");
+ panel.append(line(el("h3","","Раунд "+n),chooser,label),canvas);
+ const bar=el("div","row");bar.append(time,slider,button("Весь раунд",()=>{slider.value=r.end_s;paint()}));panel.append(bar);
+ const legend=el("div","pills");panel.append(legend);
+ function paint(){
+  const t=+slider.value;time.textContent=moment(t);legend.replaceChildren();
+  ctx.clearRect(0,0,w,h);ctx.globalAlpha=.6;
+  if(img.naturalWidth)ctx.drawImage(img,0,0,w,h);
+  ctx.globalAlpha=1;ctx.lineJoin="round";ctx.lineCap="round";
+  for(const id of highlight){
+   for(const outline of g.zones[id]?.outlines||[]){
+    ctx.beginPath();for(const [x,y] of outline)ctx.lineTo(x,y);ctx.closePath();
+    ctx.fillStyle="#ffdf763d";ctx.fill();ctx.strokeStyle="#ffe192";ctx.lineWidth=1;ctx.stroke()
+   }
+  }
+  if(toggle.checked)for(const s of smokes){
+   if(t<r.end_s-.25&&(t<s.first_observed_s||t>s.last_observed_s))continue;
+   ctx.beginPath();ctx.arc(...s.center,s.radius_px,0,Math.PI*2);ctx.fillStyle="#a6b5c15e";ctx.fill();
+   ctx.lineWidth=1;ctx.strokeStyle=s.smoke_kind==="one_way_candidate"?"#ffcd72":"#e6edf4";ctx.stroke()
+  }
+  for(const p of paths){
+   if(who&&who!==p.player&&who!==p.team)continue;
+   const team=m.teams.indexOf(p.team);
+   const color=colors[team*5+rosters[team].indexOf(p.player)%5];
+   const tag=txt("● "+p.player,"small");tag.style.color=color;legend.append(tag);
+   let last;
+   for(const segment of p.segments){
+    const pts=segment.filter(a=>a[0]<=t+.01);
+    if(!pts.length)continue;
+    ctx.beginPath();for(const [,x,y] of pts)ctx.lineTo(x,y);
+    ctx.strokeStyle="#071019ac";ctx.lineWidth=2.9;ctx.stroke();
+    ctx.strokeStyle=color;ctx.lineWidth=1.35;ctx.stroke();last=pts.at(-1);
+   }
+   if(last&&t-last[0]<.95){
+    ctx.beginPath();ctx.arc(last[1],last[2],3.1,0,2*Math.PI);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle="#10161e";ctx.stroke()
+   }
+  }
+ }
+ img.onload=paint;if(g.image)img.src="data:image/png;base64,"+g.image;
+ slider.oninput=toggle.onchange=paint;paint();
+ panel.append(note("В конце шкалы показаны все пути и смоки раунда. Переместите ползунок, чтобы увидеть пути до выбранного момента и смоки в этот момент. Золотой контур — возможный one-way."));
+ return panel
+}
+function overview(focus){
+ const page=box(null,""),row=el("div","rounds");
+ for(const r of m.rounds){const b=button(r.round,()=>jump(r.round),n===r.round);b.className=teamClass(r.winner);b.title="Раунд "+r.round+" · "+(r.winner||"Нет результата");row.append(b)}
+ const grid=box(null,"grid"),right=box(null,"stack"),r=current(),ev=onlyRound(m.events.per_round)[0],card=box();
+ card.append(line(el("h2","","Раунд "+n+"   /   "+score(r.score_after)),txt(clock(r.start_s),"muted")));
+ card.append(line(txt("Атака","muted"),teamTag(r.attack)),line(txt("Победитель","muted"),teamTag(r.winner)));
+ if(ev?.first)card.append(line(txt(ev.first.covered?"Первое устранение по ленте":"Первый видимый фраг","muted"),txt(ev.first.killer+" → "+ev.first.victim)));
+ card.append(line(txt("Спайк","muted"),txt(ev?.plant_s?"Установка в "+clock(ev.plant_s):"Нет подтверждения")),
+  line(txt("Интервалы смоков","muted"),txt(r.samples?onlyRound(m.smokes).length:"—")));
+ if(r.evidence_s!=null)card.append(note("Подтверждение счёта в "+clock(r.evidence_s)+(r.evidence_type==="previous_map_strip"?" на плашке следующей карты.":" на табло.")+" По HUD победитель — "+(r.hud_winner||"не установлен")+"."));
+ const start=box("Расстановка в первые 15 секунд");
+ for(const team of m.teams){
+  const o=onlyRound(m.patterns.per_round).find(a=>a.team===team),d=box(null,"item");
+  d.append(line(teamTag(team),txt(o?.opening||"Недостаточно данных")));
+  if(o)d.append(el("small","",o.players.map((name,i)=>name+" · "+zone(o.zones[i])).join("   /   ")));
+  start.append(d)
+ }
+ for(const change of onlyRound(m.patterns.rotations))start.append(note(change.team+"   "+change.label+" · "+clock(change.start_s)+"   "+change.players.join(", ")));
+ for(const p of onlyRound(m.patterns.pivots)){
+  start.append(note("До установки · "+p.team+"   "+p.label),button("Сравнить два момента",()=>{
+   section=1;filter=person=side="";kind="pivots";selected=[p,p];render()
+  }))
+ }
+ const buy=box("Закупка по HUD");
+ for(const [i,t] of m.teams.entries()){
+  const row=buyFor(i),b=row?.spent;
+  const amount=b?.complete!=null?fmt(b.complete)+" кр. · сверено 5/5":
+    row?.pre_spent!=null?fmt(row.pre_spent)+" кр. · прераунд":"Сверено "+(b?.verified_n??0)+" / 5";
+  buy.append(line(teamTag(t),txt(amount)))
+ }
+ right.append(card,start,buy);grid.append(mapPanel([],focus),right);page.append(row,grid);return page
+}
+function zone(id){return (id?.split(":")[1]||id||"—").replaceAll("_"," ")}
+function filters(update){
+ const line=el("div","row filters");
+ const names=[...new Set(m.events.players.filter(p=>!filter||p.team===filter).map(p=>p.player))].sort();
+ line.append(select("Команда",[["","Обе команды"],...m.teams.map(x=>[x,x])],filter,x=>{filter=x;person="";update()}),
+  select("Игрок",[["","Все игроки"],...names.map(x=>[x,x])],person,x=>{person=x;update()}),
+  select("Сторона",[["","Обе стороны"],["attack","Атака"],["defense","Защита"]],side,x=>{side=x;update()}));
+ return line
+}
+function patterns(){
+ const page=box(null,""),g=box(null,"grid"),list=box(),entries=box(null,"list");
+ const reset=()=>{selected=null;render()};
+ const controls=filters(reset);
+ controls.prepend(select("Тип повтора",[["formations","Стартовые расстановки"],["team_routes","Групповые переходы"],["player_routes","Маршруты игроков"],["rotations","Смена направления"],["pivots","Перевод атаки до установки"],["abilities","Объекты по зонам"]],kind,x=>{kind=x;reset()}));
+ const values=m.patterns[kind].filter(p=>(!filter||filter===p.team)&&(!side||side===p.side)&&(!person||person===p.player||p.players?.includes(person)||p.examples?.some(e=>e.players.includes(person))));
+ let left=box();
+ function show(p,e){
+  selected=[p,e];n=e.round;
+  const z=kind==="formations"?m.patterns.per_round.find(o=>o.round===n&&o.team===p.team)?.zones:p.zones;
+  const next=mapPanel(z||[],{team:p.team,...e});
+  if(e.plant_s!=null){
+   const times=box(null,"pills"),slider=next.querySelector("input[type=range]");
+   for(const [label,t] of [[e.from_lane,e.start_s],[e.to_lane,e.end_s],["Установка",e.plant_s]]){
+    times.append(button(label+" · "+moment(t),()=>{slider.value=t;slider.oninput()}))
+   }
+   next.prepend(times)
+  }
+  next.prepend(el("p","eyebrow",p.team+"   /   "+sideName(p.side)),el("h2","",p.label));
+  next.append(button("Открыть раунд "+n,()=>jump(n)));left.replaceWith(next);left=next
+ }
+ list.append(el("h2","","Найдено · "+values.length));
+ if(kind==="pivots")list.append(note("Ищем группу из трёх атакующих на одном фланге, затем на другом перед установкой. Минимум двое должны появиться в обеих группах. Это повод проверить возможный фейк по записи."));
+ if(!values.length)entries.append(el("p","empty","Нет подходящих наблюдений. Попробуйте другую сторону или тип повтора."));
+ for(const p of values){
+  const d=box(null,"item"),examples=p.examples||[p],tags=box(null,"pills");
+  d.append(line(teamTag(p.team),txt((p.player?p.player+"   /   ":"")+sideName(p.side),"muted small")),el("h3","",p.label));
+  if(p.count)d.append(el("small","",(person&&!p.player?"По всей команде · ":"")+ratio(p.count,p.eligible_rounds)+" раундов с наблюдениями  ·  Победы "+ratio(p.wins,p.decided)));
+  else if(p.plant_s!=null){
+   d.append(note(p.from_lane+" · "+p.first_players.join(", ")),note(p.to_lane+" · "+p.last_players.join(", ")),
+            note("Установка в "+clock(p.plant_s)+". Место установки и намерение фейка требуют проверки по видео."))
+  }else d.append(note("Гипотеза о смене фланга. "+p.players.join(", ")));
+  for(const e of examples){
+   if(person&&!p.player&&!e.players?.includes(person))continue;
+   tags.append(button("R"+e.round+" · "+clock(e.start_s),()=>show(p,e)))
+  }
+  d.append(tags);entries.append(d)
+ }
+ list.append(entries);g.append(left,list);page.append(controls,g);
+ if(values.length){
+  const p=selected&&values.includes(selected[0])?selected[0]:values[0];
+  const e=selected&&selected[0]===p?selected[1]:p.examples?.find(x=>!person||p.player||x.players.includes(person))||p;
+  show(p,e)
+ }else left.append(note("Повторы ищутся по разным раундам одной стороны. Смена направления рассматривается отдельно."));
+ return page
+}
+function players(){
+ const page=box(null,"stack"),summary=box("Результаты команд");
+ summary.append(table(["Команда","Победы","Атака","Защита","Пистолетные","Лучшая серия","Победы после первого фрага","Установки","Победы после установки"],m.sides.map(s=>{
+  const t=m.events.teams.find(x=>x.team===s.team);
+  const first=m.events.per_round.filter(r=>r.winner&&r.first?.covered&&r.first.team===s.team);
+  return [teamTag(s.team),ratio(s.won,s.decided),ratio(s.attack_wins,s.attack_rounds),ratio(s.defense_wins,s.defense_rounds),
+   s.pistols.map(n=>"R"+n).join(", ")||"—",s.streak.length?"R"+s.streak[0]+"–"+s.streak.at(-1):"—",
+   ratio(first.filter(r=>r.winner===s.team).length,first.length),t?.plants,ratio(t?.postplant_wins,t?.postplant_decided)]
+ })),note("Пистолетные и серии побед определены по счёту. Первые устранения и установки учитываются только при наличии наблюдений."));
+ page.append(summary);
+ for(const team of m.teams){
+  const card=box(),list=m.events.players.filter(p=>p.team===team).sort((a,b)=>b.kills-a.kills);
+  card.append(el("h2",teamClass(team),team));
+  card.append(table(["Игрок","Агент","В составе","Устр.","Смерти","Асс.","Первые","Смерти HUD","Умения?","Ульты?"],list.map(p=>[
+   button(p.player,()=>{filter=p.team;person=p.player;side="";kind="player_routes";selected=null;section=1;render()}),p.agent,p.rounds_seen,p.kills,p.deaths,p.assists,p.first_kills,p.hud_deaths,p.ability_candidates,p.ultimate_candidates])));
+  page.append(card)
+ }
+ page.append(note("Показаны события трансляции с установленным игроком. В «Первые» включены только эпизоды с непрерывно видимым началом. Нажмите на ник, чтобы перейти к маршрутам игрока."));
+ return page
+}
+function economy(){
+ const page=box(null,"stack"),sum=box("Экономика команд");
+ const comparison=(title,x)=>note(title+" · "+x.rounds+" раундов. Выше траты у победителя — "+x.higher_spend_wins+", у проигравшего — "+x.lower_spend_wins+", равны — "+x.equal_spend+". Исключено "+x.excluded+".");
+ sum.append(table(["Команда","Сверено закупок","Среднее по сверенным","Показания игроков","По оценке","Неизвестно"],m.economy.teams.map(t=>[teamTag(t.team),ratio(t.spent.complete_rounds,t.rounds),fmt(t.spent.avg_complete),t.spent.observed_n+t.spent.derived_n,t.spent.estimated_n,t.spent.unknown_n])));
+ sum.append(comparison("Сверены все десять игроков",m.economy.comparison),
+  comparison("Показано в прераунде",m.economy.pre_comparison),
+  note("В прераунде берём расходы пяти карточек команды на двух последних кадрах. Для индивидуальной сверки также проверяем бюджет и остаток каждого игрока в начале игры. Выборки пересекаются. Складывать их нельзя."));
+ const card=box("Кредиты по раундам");
+ const amt=(i,r,key)=>{const a=buyFor(i,r)?.[key];return a?.complete!=null?fmt(a.complete):txt((a?.verified_n||0)+"/5","muted")};
+ card.append(table(["Раунд",...m.teams.flatMap(t=>[t+" · прераунд","Бюджет","Сверено","Остаток"]),"Победитель"],m.rounds.map(r=>[
+  button("R"+r.round,()=>jump(r.round)),...[0,1].flatMap(i=>[fmt(buyFor(i,r.round)?.pre_spent),...["budget","spent","balance"].map(k=>amt(i,r.round,k))]),teamTag(r.winner)])));
+ card.append(note("Суммы указаны в кредитах. Дробь означает число проверенных показаний из пяти. Бюджет рассчитан как остаток плюс показанные траты. В «Сверено» входят расходы после сверки с балансом в игре. Справочник цен "+(m.economy.patch||"не указан")+"."));
+ page.append(sum,card);return page
+}
+function abilities(){
+ const page=box(null,"stack"),card=box("Повтор расхода по таймеру"),list=box(null,"list");
+ const rows=m.events.abilities.filter(a=>(!filter||a.team===filter)&&(!person||a.player===person)&&(!side||a.examples.some(x=>x.side===side)));
+ for(const a of rows){
+  const entry=box(null,"item"),pills=box(null,"pills");
+  const uses=a.examples.filter(e=>!side||e.side===side);
+  entry.append(line(el("h3","",a.player+" · "+a.agent+" / "+a.ability),teamTag(a.team)));
+  entry.append(el("small","",uses.length+" наблюдений в "+new Set(uses.map(x=>x.round)).size+" раундах"));
+  for(const [role,close] of Object.entries(a.similar_by_side||{})){
+   if(close.length<2||side&&side!==role)continue;
+   const times=close.map(e=>e.elapsed_s);
+   entry.append(note(sideName(role)+" · через "+Math.floor(Math.min(...times))+"–"+Math.ceil(Math.max(...times))+" с после старта. Раунды "+close.map(e=>e.round).join(", ")+"."))
+  }
+  for(const e of uses)pills.append(button("R"+e.round+" · "+(e.elapsed_s==null?clock(e.timestamp_s):"+"+Math.round(e.elapsed_s)+" с"),()=>jump(e.round,{end_s:e.timestamp_s,players:[a.player],team:a.team})));
+  entry.append(pills);list.append(entry)
+ }
+ if(!rows.length)list.append(el("p","empty","Нет наблюдений по выбранному фильтру."));
+ card.append(note("Изменения зарядов и ультимейтов по HUD — кандидаты. Для повторов сравниваются разные раунды с известным стартом в окне 5 секунд. Позиции подтверждённых серий на мини-карте доступны в разделе «Паттерны»."),list);
+ page.append(filters(render),card);
+ return page
+}
+function quality(){
+ const page=box(null,"stack"),c=m.coverage,a=m.events.coverage,p=m.patterns.coverage;
+ const card=box("Покрытие наблюдений");
+ const checks=[["Отсчёты всего в прогоне",fmt(m.run.samples)],["Игра с разобранной мини-картой",fmt(c.live_samples)],
+ ["Раунды с известным стартом",ratio(c.starts,m.rounds.length)],["Исход определён по счёту HUD",ratio(c.hud_results,m.rounds.length)],
+ ["Позиции для анализа путей",p.live_positions?ratio(fmt(p.accepted_positions),fmt(p.live_positions)):"—"],["Наблюдения смерти по HUD",fmt(a.hud_deaths)],
+ ["Устранения в ленте",fmt(a.kills)],["Совпадения ленты со смертью HUD",fmt(a.matched_deaths)],
+ ["Установки спайка",fmt(a.plants)],["Наблюдаемые интервалы смоков",m.smokes.length],["Возможный one-way",m.smokes.filter(s=>s.smoke_kind==="one_way_candidate").length]];
+ if(m.run.verified!=null)checks.push(["Исходные кадры для проверки",m.run.verified]);
+ if(m.source==="reviewed")checks.push(["Видно у контрольной отметки",ratio(c.anchors,c.rounds_expected)],["Совпал победитель",ratio(c.winner_matched,c.rounds_expected)],["Совпал счёт до и после",ratio(c.hud_matched,c.rounds_expected)],["Расходится счёт",c.score_conflicts.join(", ")||"нет"],["Расходится сторона",c.side_conflicts.join(", ")||"нет"]);
+ card.append(table(["Показатель","Значение"],checks),note("Доля принятых точек относится только к сохранённым позициям. Она не измеряет точность распознавания. Отсутствие ленты или мини-карты ограничивает наблюдаемость."));
+ const rounds=box("Проверка по раундам");
+ rounds.append(table(["Раунд","Первый кадр","Последний кадр","Отсчёты","Разрывы","Счёт HUD после","Итог","Проверка"],m.rounds.map(r=>[
+  button("R"+r.round,()=>jump(r.round)),clock(r.start_s),clock(r.end_s),r.samples,r.live_gaps,score(r.hud_after),score(r.score_after),clock(r.evidence_s)])));
+ if(c.missing.length)rounds.append(note("Пропуски в нумерации или без мини-карты · "+c.missing.join(", ")));
+ page.append(card,rounds);return page
+}
+setMap(0);
+</script></body></html>

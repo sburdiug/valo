@@ -1,0 +1,20 @@
+[project]
+name = "valo"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.3",
+    "opencv-python==5.0.0.93",
+    "pillow==13.0.0",
+    "pyyaml==6.0.3",
+    "onnxruntime==1.31.0",
+    "torch==2.11.0",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

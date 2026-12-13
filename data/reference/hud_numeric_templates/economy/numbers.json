@@ -1,0 +1,298 @@
+{
+  "samples": [
+    {
+      "file": "numbers/000.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "100"
+    },
+    {
+      "file": "numbers/001.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "4600"
+    },
+    {
+      "file": "numbers/003.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "4500"
+    },
+    {
+      "file": "numbers/004.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "250"
+    },
+    {
+      "file": "numbers/006.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2500"
+    },
+    {
+      "file": "numbers/007.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "550"
+    },
+    {
+      "file": "numbers/009.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "3600"
+    },
+    {
+      "file": "numbers/010.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "50"
+    },
+    {
+      "file": "numbers/012.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "950"
+    },
+    {
+      "file": "numbers/013.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "4450"
+    },
+    {
+      "file": "numbers/015.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "800"
+    },
+    {
+      "file": "numbers/016.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "0"
+    },
+    {
+      "file": "numbers/018.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "50"
+    },
+    {
+      "file": "numbers/019.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "750"
+    },
+    {
+      "file": "numbers/021.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "800"
+    },
+    {
+      "file": "numbers/022.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "50"
+    },
+    {
+      "file": "numbers/024.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "0"
+    },
+    {
+      "file": "numbers/025.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "800"
+    },
+    {
+      "file": "numbers/027.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "800"
+    },
+    {
+      "file": "numbers/028.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "0"
+    },
+    {
+      "file": "numbers/030.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "50"
+    },
+    {
+      "file": "numbers/031.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "750"
+    },
+    {
+      "file": "numbers/033.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "750"
+    },
+    {
+      "file": "numbers/034.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2200"
+    },
+    {
+      "file": "numbers/036.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "950"
+    },
+    {
+      "file": "numbers/037.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2150"
+    },
+    {
+      "file": "numbers/039.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2300"
+    },
+    {
+      "file": "numbers/040.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "300"
+    },
+    {
+      "file": "numbers/042.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2100"
+    },
+    {
+      "file": "numbers/043.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "200"
+    },
+    {
+      "file": "numbers/045.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "5000"
+    },
+    {
+      "file": "numbers/046.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1650"
+    },
+    {
+      "file": "numbers/048.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1100"
+    },
+    {
+      "file": "numbers/049.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1250"
+    },
+    {
+      "file": "numbers/051.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2050"
+    },
+    {
+      "file": "numbers/052.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2950"
+    },
+    {
+      "file": "numbers/054.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1450"
+    },
+    {
+      "file": "numbers/055.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "7000"
+    },
+    {
+      "file": "numbers/057.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1900"
+    },
+    {
+      "file": "numbers/058.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "0"
+    },
+    {
+      "file": "numbers/060.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "3000"
+    },
+    {
+      "file": "numbers/061.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2700"
+    },
+    {
+      "file": "numbers/063.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "7300"
+    },
+    {
+      "file": "numbers/064.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "50"
+    },
+    {
+      "file": "numbers/066.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2500"
+    },
+    {
+      "file": "numbers/067.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2300"
+    },
+    {
+      "file": "numbers/069.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "150"
+    },
+    {
+      "file": "numbers/070.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "2000"
+    },
+    {
+      "file": "numbers/072.png",
+      "split": "train",
+      "family": "credits",
+      "expected": "1800"
+    }
+  ]
+}

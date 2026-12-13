@@ -1,0 +1,56 @@
+{
+  "balance_patch": "13.08",
+  "checked_on": "2026-10-19",
+  "source_build": "13.08.00.5627607",
+  "source_extracted_on": "2026-10-14",
+  "sources": [
+    {
+      "url": "https://valorant.gs/weapons/",
+      "fields": [
+        "21 weapon names",
+        "credit prices"
+      ],
+      "method": "Published table cross-checked with the downloaded public JSON API."
+    },
+    {
+      "url": "https://valorant.gs/data/",
+      "fields": [
+        "source build",
+        "extraction date",
+        "reuse attribution"
+      ]
+    },
+    {
+      "url": "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-13-06/",
+      "fields": [
+        "Warden introduced in 13.06",
+        "Warden costs 2900 credits"
+      ]
+    },
+    {
+      "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+      "fields": [
+        "current patch notes; no weapon price changes announced"
+      ]
+    },
+    {
+      "url": "https://valorant.gs/api/v1/weapons/",
+      "sha256": "17c6f5c2bd5831c47efa4a466d517ee322dd723cb4c8a618d396d78c7b6885d1"
+    },
+    {
+      "url": "https://valorant.gs/api/v1/gear/",
+      "sha256": "624f11bf180b668e3f4b20b36d89e540a27670f273065b59420bd16c230bb0dc"
+    },
+    {
+      "url": "https://valorant.gs/api/v1/meta/",
+      "sha256": "009da879807219574663ea0254413d2b549f12f5155c9d7fabbb4468975cacc7"
+    }
+  ],
+  "notes": [
+    "Game data belongs to Riot Games. valorant.gs is an unofficial game-file extractor; attribution: https://valorant.gs/.",
+    "Classic and Melee are free default equipment, recorded as zero; the source table renders their cost as a dash.",
+    "Prices are new-purchase costs, not proof that the current holder paid for an observed weapon.",
+    "Agent-granted weapons and Chamber ammunition are accounted for through agent abilities, not as additional shop weapons.",
+    "A current catalog is not an availability profile for older tournament patches."
+  ]
+}
